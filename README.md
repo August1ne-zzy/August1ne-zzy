@@ -20,6 +20,8 @@ Each repository describes its workflow, available results, and current limitatio
 
 The reusable [FGO plugin](https://github.com/August1ne-zzy/astrbot-plugin-gptea-fgo) is now published with configurable group permissions, validated SQLite snapshot updates, entertainment simulation, and 79 offline core tests. Private account sessions, chat histories, provider credentials, and running bot configuration are excluded. The wider system remains under development.
 
+[最近の開発・障害調査・検証記録 / Recent engineering work](docs/gptea-engineering.md) — review-only reply experiments, isolated sticker libraries, message formatting, image-history debugging, and deployment/rollback practices. Updated 2026-11-03; implementation evidence through 2026-10-26.
+
 ## Coursework and tools
 
 - Programming coursework: C, C++, Java, Python
