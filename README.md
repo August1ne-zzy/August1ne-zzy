@@ -4,7 +4,23 @@
 
 Information Engineering student at Chuo University, interested in system operation, IT infrastructure, and data utilization.
 
-## Projects
+## 個人開発ピックアップ / Featured project
+
+### [鮮住民（鲜住民）｜家族で使う冷蔵庫アプリ](docs/fresh-resident.md)
+
+<a href="docs/fresh-resident.md"><img align="right" src="docs/fresh-resident/stock.png" width="108" alt="鮮住民の在庫一覧"></a>
+
+中国語のレシートから食材を登録し、同じ Wi-Fi にいる家族と残量を共有できます。10 品の注文画像では、画像選択後に確認画面が出るまでの時間を **6.41 秒から 0.87 秒** に短縮しました（Android エミュレーター、同一画像で各 1 回）。
+
+*Android grocery tracker with on-device OCR and local Wi-Fi sharing.*
+
+**Flutter · Dart · Kotlin · SQLite · ONNX Runtime**
+
+[画面・計測条件・同時更新の検証を見る →](docs/fresh-resident.md)
+
+<br clear="right">
+
+## その他のプロジェクト / Other projects
 
 | Project | 内容 / Overview | Tools |
 | --- | --- | --- |
