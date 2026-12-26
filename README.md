@@ -1,50 +1,56 @@
 # August1ne-zzy
 
-中央大学で情報工学を学ぶ学生です。システム運用・管理、ITインフラ、データ活用に関心があります。
+中央大学で情報工学を学んでいます。日々の仕事を支える社内システムや、クラウド基盤の運用・自動化に関心があります。個人開発では、通信が途中で切れたときや、同じ操作を繰り返したときにも、安心して使える仕組みを考えています。
 
-Information Engineering student at Chuo University, interested in system operation, IT infrastructure, and data utilization.
+## [ProjectT｜声で予定を管理するアシスタント](https://github.com/August1ne-zzy/ProjectT-Showcase)
 
-## 個人開発ピックアップ / Featured project
+<a href="https://github.com/August1ne-zzy/ProjectT-Showcase/blob/main/docs/gallery.md"><img align="right" width="282" src="https://raw.githubusercontent.com/August1ne-zzy/ProjectT-Showcase/main/assets/screenshots/home.png" alt="ProjectT のホーム画面。予定と室内環境を一覧で表示"></a>
 
-### [鮮住民（鲜住民）｜家族で使う冷蔵庫アプリ](https://github.com/August1ne-zzy/fresh-resident)
+**個人開発**　SwiftUI · Python · FastAPI · SQLite
 
-<a href="https://github.com/August1ne-zzy/fresh-resident"><img align="right" src="https://raw.githubusercontent.com/August1ne-zzy/fresh-resident/main/screens/stock.png" width="108" alt="鮮住民の在庫一覧"></a>
+「15 分後に知らせて」を英語でどう言うか聞いただけで、予定が登録されたことがありました。翻訳の質問と登録依頼を区別し、再送時には時刻を計算し直す前に処理履歴を確認するようにしました。
 
-中国語のレシートから食材を登録し、同じ Wi-Fi にいる家族と残量を共有できます。10 品の注文画像では、画像選択後に確認画面が出るまでの時間を **6.41 秒から 0.87 秒** に短縮しました（Android エミュレーター、同一画像で各 1 回）。
+公開デモでは、同じ依頼を **6 スレッドから同時に送っても登録は 1 件** です。架空のデータで試せます。
 
-*Android grocery tracker with on-device OCR and local Wi-Fi sharing.*
-
-**Flutter · Dart · Kotlin · SQLite · ONNX Runtime**
-
-[画面・計測条件・同時更新の検証を見る →](https://github.com/August1ne-zzy/fresh-resident)
+[81 秒の操作動画](https://github.com/August1ne-zzy/ProjectT-Showcase/blob/main/assets/demo/walkthrough.mp4)　·　[登録処理](https://github.com/August1ne-zzy/ProjectT-Showcase/blob/main/projectt/reminders.py)　·　[同時実行テスト](https://github.com/August1ne-zzy/ProjectT-Showcase/blob/main/tests/test_reminders.py)
 
 <br clear="right">
 
-## その他のプロジェクト / Other projects
+## [鮮住民（鲜住民）｜家族で使う食品在庫アプリ](https://github.com/August1ne-zzy/fresh-resident)
 
-| Project | 内容 / Overview | Tools |
-| --- | --- | --- |
-| [GPTea FGO Plugin](https://github.com/August1ne-zzy/astrbot-plugin-gptea-fgo) | 群単位の権限管理、SQLiteデータ同期、障害時の旧データ保持、オフライン検証を備えたAstrBotプラグイン。 / FGO reference plugin with explicit permissions and validated data updates. | Python, SQLite, asyncio |
-| [Point Cloud Ground / Building Classifier](https://github.com/August1ne-zzy/point-cloud-ground-building-classifier) | 近傍点の高さ・傾きを用いたルールベースの地面・建物分類。大学のチーム課題。 / Rule-based classification of gridded elevation data; coursework team project. | Python, Matplotlib |
-| [QGIS Evacuation Analysis](https://github.com/August1ne-zzy/qgis-evacuation-analysis-demo) | 避難施設・津波浸水想定・人口データを重ね合わせた空間分析。 / Coursework spatial analysis of evacuation facilities, tsunami inundation, and population. | QGIS |
+<a href="https://github.com/August1ne-zzy/fresh-resident#sync"><img align="right" width="100" src="https://raw.githubusercontent.com/August1ne-zzy/fresh-resident/main/screens/pieces-pending.png" alt="卵の追加と消費を記録し、再接続を待っている画面"></a>
 
-Each repository describes its workflow, available results, and current limitations.
+**個人開発 · Android**　Flutter · Dart · Kotlin · SQLite · ONNX Runtime
 
-## Current personal project
+親端末のロック中も、使った食材をその場で記録したい。家族の声を受け、端末に操作を保存し、再接続したら在庫を同期する仕組みを作りました。
 
-**GPTea** — a Windows-based group chat bot built on AstrBot and OneBot.
+卵を **30 個 → 31 個 → 26 個** と変更し、データベースを開き直してから 2 回同期しました。両側で残りは 26 個、履歴も購入と変更の計 3 件で一致しました。
 
-The reusable [FGO plugin](https://github.com/August1ne-zzy/astrbot-plugin-gptea-fgo) is now published with configurable group permissions, validated SQLite snapshot updates, entertainment simulation, and 79 offline core tests. Private account sessions, chat histories, provider credentials, and running bot configuration are excluded. The wider system remains under development.
+[オフラインの記録と同期](https://github.com/August1ne-zzy/fresh-resident#sync)　·　[レシート認識](https://github.com/August1ne-zzy/fresh-resident#receipt)　·　[検証条件](https://github.com/August1ne-zzy/fresh-resident#tests)
 
-[最近の開発・障害調査・検証記録 / Recent engineering work](docs/gptea-engineering.md) — review-only reply experiments, isolated sticker libraries, message formatting, image-history debugging, and deployment/rollback practices. Updated 2026-11-03; implementation evidence through 2026-10-26.
+<br clear="right">
 
-## Coursework and tools
+## [東京の一部を対象とした 3D 都市モデル｜地面判定の改善](https://github.com/August1ne-zzy/point-cloud-ground-building-classifier)
 
-- Programming coursework: C, C++, Java, Python
-- Database fundamentals: SQL filtering, aggregation, and basic operations
-- Data tools: Excel, QGIS, Matplotlib
-- Current interests: reliable operation, troubleshooting, data processing, and maintainable documentation
+<a href="https://github.com/August1ne-zzy/point-cloud-ground-building-classifier"><img align="right" width="268" src="https://raw.githubusercontent.com/August1ne-zzy/point-cloud-ground-building-classifier/main/docs/district.png" alt="公開用の合成格子から作成した架空の街区。緑が地面、橙が建物"></a>
 
-## About this portfolio
+**大学のチーム開発 · 5 人**　Python · Matplotlib
 
-This profile collects coursework and personal projects. Project descriptions distinguish implemented features from future work; evaluation results and production-readiness are stated only where verified.
+もう 1 人のメンバーと地面判定を担当しました。欠測点の補い方で、離れた地点の判定まで変わることに着目しました。
+
+8 点の合成格子で、欠けた 1 点を 8 近傍の平均で先に補うと、残り 7 点のうち 4 点が建物から地面に変わります。判定と補完を分け、既知の点のラベルを保ったまま欠測を補えるようにしました。
+
+[判定処理](https://github.com/August1ne-zzy/point-cloud-ground-building-classifier/blob/main/pointcloud/classifier.py)　·　[比較実験](https://github.com/August1ne-zzy/point-cloud-ground-building-classifier/blob/main/demo/queue.py)　·　[回帰テスト](https://github.com/August1ne-zzy/point-cloud-ground-building-classifier/blob/main/tests/test_demo.py)
+
+<br clear="right">
+
+各プロジェクトで生成 AI を活用しています。担当範囲、検証条件、公開しているデータの範囲は各リポジトリに記載しています。
+
+<details>
+<summary>その他の制作物・学習内容</summary>
+
+- [GPTea FGO Plugin](https://github.com/August1ne-zzy/astrbot-plugin-gptea-fgo)　権限管理、SQLite のデータ更新、障害時の旧データ保持。[開発・運用の記録（中国語）](docs/gptea-engineering.md)
+- [QGIS Evacuation Analysis](https://github.com/August1ne-zzy/qgis-evacuation-analysis-demo)　避難施設・津波浸水想定・人口データを重ね合わせた空間分析。
+- 大学で学んだ言語・ツール　C、C++、Java、Python、SQL、QGIS、Matplotlib
+
+</details>
